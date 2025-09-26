@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forms</title>
+</head>
+<style>
+
+.name-fields{
+    display: flex;
+    gap: 10px; /* space between the two input above label*/
+}
+.name-field{
+    display: flex;
+    flex-direction: column; /* puts input above label*/
+    width: 150px; /* adjust width as needed*/
+}
+label{
+   
+    margin-bottom: 5px;
+    display: block;
+    font-weight: bold;
+}
+header{
+    background-color: rgb(255, 51, 0);
+    padding: 5px;
+    color: white;
+    font-size: larger;
+    font-weight: bold;
+ 
+}
+.form-group{
+    margin-bottom: 15px;
+}
+input[type="text"], input[type="number"] {
+    
+    padding: 6px;
+    box-sizing: border-box;
+}
+
+
+</style>
+<body>
+    <header>WUFOO</header>
+    <h2>Tuition Reimbursement</h2>
+    <hr>
+<form action="">
+    <p>Name</p>
+    <div class="name-fields">
+        <div class="name-field">
+            <input type="text" name="first">
+            <label for="fname">First</label>
+        </div>
+        <div class="name-field">
+            <input type="text" name="last">
+            <label for="lname">Last</label>
+        </div>
+
+        </div>  <br>
+
+        <!--Department-->
+        <div class="form-group">
+            <label for="department">Department</label>
+            <input type="text" name="department">
+        </div>
+        <!--University-->
+        <div class="form-group">
+            <label for="university">University/College Name</label>
+            <input type="text" name="university">
+        </div>
+
+        <!--Degree-->
+        <div class="form-group">
+            <label for="degree">Degree pursued</label>
+            <input type="text" name="degree">
+        </div>
+
+        <!--Cost per Credit-->
+        <div class="form-group">
+            <label for="cost">Cost per Credit</label>
+            <div class="cost-field">
+                <span>$</span>
+                <input type="number" name="dollars">
+                <span>.</span>
+                <input type="number" name="cents">
+            </div>
+        </div>
+
+</form>
+</body>
+</html>
